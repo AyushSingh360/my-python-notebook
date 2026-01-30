@@ -197,3 +197,9 @@ See **examples.py** for working code demonstrations.
 - **exercises.py**: Practice problems from Easy to Hard.
 - **solutions.py**: Detailed answers.
 - **summary.md**: Quick reference guide.
+
+## 12. References & Further Reading
+- **Python Docs**: [Reading and Writing Files](https://docs.python.org/3/tutorial/inputoutput.html#reading-and-writing-files) - Official Tutorial.
+- **Real Python**: [Working With Files in Python](https://realpython.com/working-with-files-in-python/) - Comprehensive guide.
+- **Real Python**: [Python's pathlib Module](https://realpython.com/python-pathlib/) - Modern file paths.
+- **GeeksforGeeks**: [File Handling in Python](https://www.geeksforgeeks.org/file-handling-python/) - Basics and examples.
